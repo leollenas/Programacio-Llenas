@@ -1,1 +1,65 @@
 
+colores=["V","B","G","E","T","L"]
+num_fichas= 4
+max_intentos= 10
+intentos=0
+ganado=0
+
+
+secreto = ["V", "B", "G", "E"]
+print("MASTERMIND")
+print("Els color son V(Vermell), B(Blau), G(Groc), E(Verd), T(Taronja) i L(Lila). \n Adivina el código de", num_fichas, "fichas en", max_intentos, "intentos.")
+print("Pistas: ● acierto exacto | ○ color desplazado | · error")
+
+while intentos< max_intentos and ganados==0
+  valido = 0
+    while valido == 0:
+        texto = input("Intento " + str(intentos + 1) + "/" + str(max_intentos) + ": ").upper()
+
+        if len(texto) != num_fichas:
+            print("ERROR: tienes que escribir exactamente", num_fichas, "letras.")
+        else:
+            valido = 1
+            for letra in texto:
+                if letra not in colores:
+                    valido = 0
+            if valido == 0:
+                print("ERROR: solo se pueden usar las letras V, B, G, E, T, L.")
+    
+    jugada=list(texto)
+    intentos +=1
+    usado_secreto = []
+    usado_jugada = []
+    for i in range(num_fichas):
+        usado_secreto.append(0)
+        usado_jugada.append(0)
+    negras=0
+    blancas=0
+
+    #aciertos exactos
+    for i in range(num_fichas):
+        if jugada[i] == secreto[i]:
+            negras += 1
+            usado_secreto[i] = 1
+            usado_jugada[i] = 1
+    for i in range(num_fichas):
+        if usado_jugada[i] == 0:
+            for j in range(num_fichas):
+                if usado_secreto[j] == 0 and jugada[i] == secreto[j]:
+                    blancas += 1
+                    usado_secreto[j] = 1
+                    break #el braek rompe el programa para terminarlo en el momento que cumple la condicion del if
+
+    vacias = num_fichas - negras - blancas
+    print("Pistas:", "●" * negras + "○" * blancas + "·" * vacias, "\n")
+
+    if negras == num_fichas:
+        ganado = 1
+ 
+
+if ganado == 1:
+    print("¡Victoria! Has adivinado el código en", intentos, "intentos.")
+else:
+    print("Has agotado los", max_intentos, "intentos. El código secreto era:", secreto)
+   
+    
