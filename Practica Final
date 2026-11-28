@@ -3,7 +3,7 @@ colores=["V","B","G","E","T","L"]
 num_fichas= 4
 max_intentos= 10
 intentos=0
-ganado=0
+ganados=0
 
 
 secreto = ["V", "B", "G", "E"]
@@ -11,8 +11,8 @@ print("MASTERMIND")
 print("Els color son V(Vermell), B(Blau), G(Groc), E(Verd), T(Taronja) i L(Lila). \n Adivina el código de", num_fichas, "fichas en", max_intentos, "intentos.")
 print("Pistas: ● acierto exacto | ○ color desplazado | · error")
 
-while intentos< max_intentos and ganados==0
-  valido = 0
+while intentos< max_intentos and ganados==0:
+    valido = 0
     while valido == 0:
         texto = input("Intento " + str(intentos + 1) + "/" + str(max_intentos) + ": ").upper()
 
@@ -54,11 +54,10 @@ while intentos< max_intentos and ganados==0
     print("Pistas:", "●" * negras + "○" * blancas + "·" * vacias, "\n")
 
     if negras == num_fichas:
-        ganado = 1
- 
-
-if ganado == 1:
+        ganados = 1
+if ganados == 1:  
     print("¡Victoria! Has adivinado el código en", intentos, "intentos.")
+
 else:
     print("Has agotado los", max_intentos, "intentos. El código secreto era:", secreto)
    
