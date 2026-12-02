@@ -6,8 +6,10 @@ Cognoms - Llenas Doña
 Classe - 1r A
 Modalitat - Tecnologic
 
-Presentacio:
-Me llamo Leo, me gusta jugar a futbol, al pc y estar con mis amigos.
+👋**Presentacio:**👋![alt text](image-1.png)
+    ·Me llamo Leo, me gusta jugar a futbol, al pc y estar con mis amigos.
 
+🧑‍💻**Programes:**🧑‍💻![alt text](image.png)
+    ·Mastermind
 
 
