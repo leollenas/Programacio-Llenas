@@ -5,15 +5,16 @@
 *Projectes de l'assignatura de 1r de Batxillerat - El Calamot*
 
 ### ![Banner de Leo Llenas](bannerleo.png)
+<img align="right" width="160" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
 
-### 👋 **Biografia:** 👋<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+### 📚 **Biografia:** 📚
 * **Nom:** Leo
 * **Cognoms:** Llenas Doña
 * **Classe:** 1r A
 * **Modalitat:** Tecnològic
 
-### 👋 **Presentació:** 👋<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+### 👋 **Presentació:** 👋
 * Me llamo Leo, me gusta jugar a futbol, al pc y estar con mis amigos.
 
-### 🧑‍💻 **Programes:** 🧑‍💻<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+### 🧑‍💻 **Programes:** 🧑‍💻
 * Mastermind
