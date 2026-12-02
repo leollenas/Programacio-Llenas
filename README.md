@@ -2,8 +2,8 @@
 
 
 ### **💻 Programacio-Llenas 💻**
-Projectes de l'assignatura de 1r de Batxillerat - El Calamot
-
+*Projectes de l'assignatura de 1r de Batxillerat - El Calamot*
+![Banner de Leo Llenas](bannerleo.png)
 
 * **Nom:** Leo
 * **Cognoms:** Llenas Doña
