@@ -1,9 +1,9 @@
 # Programacio-Llenas
 
-<div align="center">
-# 💻 Programacio-Llenas
+
+### **💻 Programacio-Llenas 💻**
 Projectes de l'assignatura de 1r de Batxillerat - El Calamot
-</div>
+
 
 * **Nom:** Leo
 * **Cognoms:** Llenas Doña
