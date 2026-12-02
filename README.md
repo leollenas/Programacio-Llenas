@@ -5,7 +5,7 @@
 *Projectes de l'assignatura de 1r de Batxillerat - El Calamot*
 
 ### ![Banner de Leo Llenas](bannerleo.png)
-<img align="right" width="160" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 ### 📚 **Biografia:** 📚
 * **Nom:** Leo
