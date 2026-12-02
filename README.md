@@ -3,7 +3,6 @@
 
 ### **💻 Programacio-Llenas 💻**
 *Projectes de l'assignatura de 1r de Batxillerat - El Calamot*
-
 ### ![Banner de Leo Llenas](bannerleo.png)
 <img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
