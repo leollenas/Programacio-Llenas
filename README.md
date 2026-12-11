@@ -16,5 +16,4 @@
 * Me llamo Leo, me gusta jugar a futbol, al pc y estar con mis amigos.
 
 ### 🧑‍💻 **Programes:** 🧑‍💻
-1. <a href="https://leollenas.pyscriptapps.com/mastermind/latest/" target="_blank" rel="noopener" noreferrer">Mastermind</a>
-
+[Mastermind](https://leollenas.pyscriptapps.com/mastermind/latest/)
