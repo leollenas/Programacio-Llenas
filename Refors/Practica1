@@ -1,4 +1,4 @@
-nom=input(str("El teu nom:"))
+nom=input(str("Nom:"))
 entrades=input("Quantes entrades vols?")
 entrades=int(entrades)
 preu=input("Preu per entrada:")
