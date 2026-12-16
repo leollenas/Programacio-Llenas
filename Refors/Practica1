@@ -1,7 +1,8 @@
 nom=input(str("El teu nom:"))
 entrades=input("Quantes entrades vols?")
 entrades=int(entrades)
-preu=4
+preu=input("Preu per entrada:")
+preu=int(preu)
 preu=preu*entrades
 if entrades>=4:
     preuf= preu-5
