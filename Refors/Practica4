@@ -1,1 +1,23 @@
+secret=7
+intents=4
+while intents >= 1:
+    num=input("Esdivina el numero(1-10):")
+    num=int(num)
+    if num==secret:
+        print("Enhorabona!L'has encertat!")
+        break
+    elif num>7:
+        print("Es mes petit!")
+        intents= intents-1
+    elif num<7:
+        print("Es mes gran!")
+        intents= intents-1
+    elif num>10:
+        print("ERROR")
+        intents= intents-1
+    else:
+        print("Posa un numero.")
+        intents= intents-1
 
+if intents==0:
+    print("Has esgotat els intents. El numero era el 7.")
